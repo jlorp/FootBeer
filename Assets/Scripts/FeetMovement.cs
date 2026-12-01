@@ -144,7 +144,7 @@ public class FeetMovement : MonoBehaviour
         }
         else if(crotchMovementInput.y == 0)
         {
-            crotchMovementInput.y = (-Mathf.Sign(crotchRB.velocity.y) * 0.1f);
+            crotchMovementInput.y = (-Mathf.Sign(crotchRB.velocity.y) * (0.05f * feetGrounded));
         }
 
         UpdateCrotchVelocity(crotchMovementInput.x, crotchMovementInput.y);

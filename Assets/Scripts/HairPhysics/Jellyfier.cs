@@ -47,7 +47,7 @@ public class Jellyfier : MonoBehaviour
 
     private void Update()
     {
-        ApplyPressureToFullForm(-body.velocity * Time.deltaTime * hairMovement);
+        if(body!=null) ApplyPressureToFullForm(-body.velocity * Time.deltaTime * hairMovement);
         ApplyNoise(scale, scrollSpeed, positionEffect);
         UpdateVertices();
 
